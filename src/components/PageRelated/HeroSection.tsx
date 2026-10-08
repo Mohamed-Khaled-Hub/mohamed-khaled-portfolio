@@ -1,5 +1,6 @@
 // Core
-import { Mail, MapPin, Phone } from 'lucide-react'
+import Link from 'next/link'
+import { FileText, Mail, MapPin, Phone } from 'lucide-react'
 // Components
 import CdnImage from '@/src/components/UiRelated/CdnImage'
 import ExternalLink from '@/src/components/UiRelated/ExternalLink'
@@ -21,20 +22,29 @@ export default function HeroSection({ personal, summary }: HeroSectionProps) {
                     <p className='home-hero-title'>{personal.title}</p>
                     <p className='home-hero-summary'>{summary}</p>
                     <div className='home-hero-actions'>
-                        <a
+                        <Link
                             href={`mailto:${personal.email}`}
                             className='home-hero-button-primary'
                         >
                             <Mail size={18} aria-hidden />
                             Email me
-                        </a>
-                        <a
+                        </Link>
+                        <Link
+                            href='/cv/Mohamed_Khaled_CV.pdf'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            className='home-hero-button-secondary'
+                        >
+                            <FileText size={18} aria-hidden />
+                            View CV
+                        </Link>
+                        <Link
                             href={`tel:${personal.phone.replace(/\s/g, '')}`}
                             className='home-hero-button-secondary'
                         >
                             <Phone size={18} aria-hidden />
                             {personal.phone}
-                        </a>
+                        </Link>
                         <ExternalLink
                             href={personal.github}
                             className='home-hero-link'
