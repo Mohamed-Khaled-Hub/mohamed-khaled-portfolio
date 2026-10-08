@@ -28,12 +28,10 @@ export const SKILL_LABELS: Record<string, string> = {
     frontEnd: 'Frontend',
     backEnd: 'Backend',
     databases: 'Databases',
-    cloudAndDevOps: 'Cloud and DevOps',
-    testingAndQA: 'Testing and QA',
-    practices: 'Practices',
     security: 'Security',
+    testingAndTools: 'Testing and Tools',
     ai: 'AI',
-    professional: 'Professional',
+    practices: 'Practices',
 }
 
 export const SECTIONS: Section[] = [

@@ -58,12 +58,10 @@ export type Skills = {
     frontEnd: string[]
     backEnd: string[]
     databases: string[]
-    cloudAndDevOps: string[]
-    testingAndQA: string[]
-    practices: string[]
     security: string[]
+    testingAndTools: string[]
     ai: string[]
-    professional: string[]
+    practices: string[]
 }
 
 export type AdditionalInformation = {

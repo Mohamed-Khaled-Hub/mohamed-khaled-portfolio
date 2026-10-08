@@ -1,16 +1,14 @@
 {
     "personal": {
         "name": "Mohamed Khaled Mohamed Gaber",
-        "title": "Full Stack Developer | Software Engineer",
-        "location": "Alexandria, Egypt",
+        "title": "Full Stack Developer | Next.js, React, NestJS, TypeScript",
+        "location": "Alexandria, Egypt (Open to Remote / Relocation)",
         "phone": "+20 127 354 4169",
         "email": "mohameddkhaled980@gmail.com",
         "linkedin": "https://linkedin.com/in/mohamed-k-7bb520380",
         "github": "https://github.com/Mohamed-Khaled-Hub"
     },
-
-    "summary": "Full Stack Developer and Software Engineer with a bachelor's degree in Computer Science and over a year of professional software development experience across the full lifecycle: requirements, software design, coding, software testing, and support. Builds web applications with TypeScript, Node.js, NestJS, Next.js, React, and MongoDB, secured with JWT, OAuth2, and role-based access control. Strong problem-solving, communication, and team coordination skills in Agile teams.",
-
+    "summary": "Full Stack Developer with a B.Sc. in Computer Science, delivering client and internship projects since May 2025. Builds responsive web applications and dashboards with Next.js, React, TypeScript, and Tailwind CSS, backed by NestJS, Node.js, and MongoDB APIs secured with JWT, OAuth2, and role-based access control. Also built RAG and graph-based projects with FastAPI, LangChain, and Neo4j.",
     "education": [
         {
             "degree": "Bachelor's Degree in Computer Science",
@@ -22,7 +20,6 @@
             "grade": "B+ (Very Good)"
         }
     ],
-
     "experience": [
         {
             "position": "Full Stack Developer (Freelance)",
@@ -47,8 +44,7 @@
             "endDate": "2026-04",
             "location": "Remote",
             "description": [
-                "Trained and evaluated LLMs on code generation and general generation tasks across multiple AI training platforms, performing data annotation and quality review on 100+ tasks.",
-                "Deepened backend and AI engineering skills beyond the graduation curriculum, including NestJS, FastAPI, LangChain, RAG, and Neo4j, then applied them to 3 self-directed full-stack projects with 80+ combined API endpoints."
+                "Trained and evaluated LLMs on code generation and general generation tasks across multiple AI training platforms, performing data annotation and quality review on 100+ tasks."
             ]
         },
         {
@@ -80,8 +76,29 @@
             ]
         }
     ],
-
     "projects": [
+        {
+            "name": "WatchNext",
+            "subtitle": "Graph-Based Movie Recommendation App",
+            "technologies": [
+                "Next.js",
+                "TypeScript",
+                "NestJS",
+                "Neo4j",
+                "Tailwind CSS",
+                "Vercel"
+            ],
+            "description": [
+                "Developed a movie discovery platform with graph-based recommendations, modeling actor-director connections and user taste graphs in Neo4j with Cypher.",
+                "Structured a modular NestJS backend with 20+ JWT-protected endpoints and parameterized Cypher queries to prevent injection."
+            ],
+            "demoVideo": "https://res.cloudinary.com/jwllq2cg/video/upload/v1790621687/watchnext.mp4",
+            "links": {
+                "liveDemo": "https://watchnext-frontend-three.vercel.app/",
+                "githubFrontend": "https://github.com/Mohamed-Khaled-Hub/watchnext-frontend",
+                "githubBackend": "https://github.com/Mohamed-Khaled-Hub/watchnext-backend"
+            }
+        },
         {
             "name": "FCDS Mentor",
             "subtitle": "University RAG System",
@@ -94,38 +111,16 @@
                 "ChromaDB",
                 "SQLite"
             ],
-            "demoVideo": "https://res.cloudinary.com/jwllq2cg/video/upload/v1790621767/fcds-mentor.mp4",
-            "links": {
-                "githubFrontend": "https://github.com/Mohamed-Khaled-Hub/fcds-mentor-frontend",
-                "githubBackend": "https://github.com/Mohamed-Khaled-Hub/fcds-mentor-backend"
-            },
             "description": [
                 "Designed an LLM-powered academic advisor with Gemini AI answering student queries from 2 official university regulation PDFs.",
                 "Engineered a FastAPI and LangChain RAG pipeline using ChromaDB for storing vector embeddings and executing cosine similarity search, achieving 98% context retrieval accuracy on a 200-question test set.",
                 "Enforced RBAC for 2 roles across 4 academic years to target notifications by role and year."
-            ]
-        },
-        {
-            "name": "WatchNext",
-            "subtitle": "Graph-Based Movie Recommendation App",
-            "technologies": [
-                "Next.js",
-                "TypeScript",
-                "NestJS",
-                "CognoDB",
-                "Neo4j",
-                "Tailwind CSS"
             ],
-            "demoVideo": "https://res.cloudinary.com/jwllq2cg/video/upload/v1790621687/watchnext.mp4",
+            "demoVideo": "https://res.cloudinary.com/jwllq2cg/video/upload/v1790621767/fcds-mentor.mp4",
             "links": {
-                "liveDemo": "https://watchnext-frontend-three.vercel.app/",
-                "githubFrontend": "https://github.com/Mohamed-Khaled-Hub/watchnext-frontend",
-                "githubBackend": "https://github.com/Mohamed-Khaled-Hub/watchnext-backend"
-            },
-            "description": [
-                "Developed a movie discovery platform with graph-based recommendations, modeling actor-director connections and user taste graphs in Neo4j with Cypher.",
-                "Structured a modular NestJS backend with 20+ JWT-protected endpoints and parameterized Cypher queries to prevent injection."
-            ]
+                "githubFrontend": "https://github.com/Mohamed-Khaled-Hub/fcds-mentor-frontend",
+                "githubBackend": "https://github.com/Mohamed-Khaled-Hub/fcds-mentor-backend"
+            }
         },
         {
             "name": "Restaurant Management & Recommendation API",
@@ -138,23 +133,20 @@
                 "Jest",
                 "Postman"
             ],
-            "links": {
-                "github": "https://github.com/Mohamed-Khaled-Hub/restaurant-management"
-            },
             "description": [
                 "Built a RESTful NestJS API with 14 endpoints and DTO validation, covered by Jest unit and integration tests.",
                 "Created a 4-stage MongoDB aggregation pipeline ranking restaurants by cuisine, ratings, and popularity, with 2dsphere location search."
-            ]
+            ],
+            "links": {
+                "github": "https://github.com/Mohamed-Khaled-Hub/restaurant-management"
+            }
         }
     ],
-
     "skills": {
         "languages": [
             "TypeScript",
             "JavaScript",
             "Python",
-            "Java",
-            "C#",
             "SQL"
         ],
         "frontEnd": [
@@ -163,7 +155,8 @@
             "Tailwind CSS",
             "HTML5",
             "CSS3",
-            "Responsive Web Design"
+            "Responsive Web Design",
+            "Framer Motion"
         ],
         "backEnd": [
             "Node.js",
@@ -172,69 +165,43 @@
             "FastAPI",
             "RESTful APIs",
             "GraphQL",
-            "API Design",
-            "Swagger/OpenAPI",
-            "Shopify Storefront API"
+            "Swagger/OpenAPI"
         ],
         "databases": [
+            "MongoDB (Mongoose)",
             "PostgreSQL",
             "MySQL",
             "SQLite",
-            "MongoDB (Mongoose)",
             "Neo4j (Cypher)",
-            "CognoDB",
-            "Vector Databases (ChromaDB, FAISS)"
+            "ChromaDB"
         ],
-        "cloudAndDevOps": [
-            "AWS (EC2, S3)",
+        "security": [
+            "JWT",
+            "OAuth2",
+            "Role-Based Access Control (RBAC)"
+        ],
+        "testingAndTools": [
+            "Jest",
+            "Postman",
             "Docker",
-            "CI/CD (GitHub Actions)",
             "Git",
             "Vercel"
         ],
-        "testingAndQA": [
-            "Software Testing (Unit, Integration)",
-            "Jest",
-            "Supertest",
-            "Debugging",
-            "Error Detection",
-            "Code Review",
-            "Postman"
-        ],
-        "practices": [
-            "Software Development Lifecycle",
-            "Software Design",
-            "OOP",
-            "Modular Architecture",
-            "Dependency Injection",
-            "Schema Design",
-            "Requirements Analysis",
-            "Technical Documentation",
-            "Agile/Scrum"
-        ],
-        "security": ["JWT", "OAuth2", "Role-Based Access Control (RBAC)"],
         "ai": [
-            "Generative AI",
-            "Large Language Models (LLMs)",
+            "LLMs",
             "Retrieval-Augmented Generation (RAG)",
             "LangChain",
             "Gemini API",
             "Text Embeddings",
             "Semantic Search",
-            "Document Chunking",
-            "Prompt Engineering",
-            "Model Evaluation & Data Annotation"
+            "Prompt Engineering"
         ],
-        "professional": [
-            "Problem Solving",
-            "Communication",
-            "Team Coordination",
-            "Client Meetings",
-            "Analytical Thinking",
-            "Organizational and Planning Skills"
+        "practices": [
+            "Agile/Scrum",
+            "OOP",
+            "Dependency Injection"
         ]
     },
-
     "additionalInformation": {
         "militaryStatus": "Exempted",
         "languages": [
