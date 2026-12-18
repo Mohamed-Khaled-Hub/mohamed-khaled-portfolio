@@ -8,7 +8,7 @@
         "linkedin": "https://linkedin.com/in/mohamed-k-7bb520380",
         "github": "https://github.com/Mohamed-Khaled-Hub"
     },
-    "summary": "Full Stack Developer with a B.Sc. in Computer Science, delivering client and internship projects since May 2025. Builds responsive web applications and dashboards with Next.js, React, TypeScript, and Tailwind CSS, backed by NestJS, Node.js, and MongoDB APIs secured with JWT, OAuth2, and role-based access control. Also built RAG and graph-based projects with FastAPI, LangChain, and Neo4j.",
+    "summary": "Full Stack Developer with a B.Sc. in Computer Science, delivering client and internship projects since May 2025. Builds responsive web applications and dashboards with Next.js, React, TypeScript, and Tailwind CSS, backed by NestJS, Node.js, and MongoDB APIs secured with JWT, OAuth2, and role-based access control. Also develops real-time multiplayer backend features with WebSockets and Redis, and built RAG and graph-based projects with FastAPI, LangChain, and Neo4j.",
     "education": [
         {
             "degree": "Bachelor's Degree in Computer Science",
@@ -21,6 +21,20 @@
         }
     ],
     "experience": [
+        {
+            "position": "Backend Developer (Freelance)",
+            "company": "Skru Multiplayer Backend",
+            "type": "Freelance",
+            "startDate": "2026-10",
+            "endDate": "2026-12",
+            "location": "Remote",
+            "description": [
+                "Implemented transactional audit logging for user deletion and resolved module dependency issues across NestJS, TypeScript, and MongoDB microservices.",
+                "Restored real-time TIME_SYNC rejoin and reconnection handling over WebSockets, so players can rejoin live multiplayer sessions after disconnects.",
+                "Benchmarked weekly leaderboard snapshot persistence for ~300k players against MongoDB's 16 MiB BSON limit, evaluating chunked snapshots and Redis sorted-set restoration.",
+                "Collaborated with the team through GitLab merge requests and code reviews, fixing data-consistency and edge-case defects."
+            ]
+        },
         {
             "position": "Full Stack Developer (Freelance)",
             "company": "Clinova Clinic Management System",
@@ -165,15 +179,18 @@
             "FastAPI",
             "RESTful APIs",
             "GraphQL",
-            "Swagger/OpenAPI"
+            "Microservices",
+            "Swagger/OpenAPI",
+            "WebSockets"
         ],
         "databases": [
-            "MongoDB (Mongoose)",
+            "MongoDB (Mongoose, Transactions)",
             "PostgreSQL",
             "MySQL",
             "SQLite",
             "Neo4j (Cypher)",
-            "ChromaDB"
+            "ChromaDB",
+            "Redis"
         ],
         "security": [
             "JWT",
@@ -185,6 +202,7 @@
             "Postman",
             "Docker",
             "Git",
+            "GitLab",
             "Vercel"
         ],
         "ai": [
@@ -199,7 +217,8 @@
         "practices": [
             "Agile/Scrum",
             "OOP",
-            "Dependency Injection"
+            "Dependency Injection",
+            "Code Review"
         ]
     },
     "additionalInformation": {
